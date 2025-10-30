@@ -8,11 +8,11 @@ const Cart = ({ cartok, isopen }) => {
       <section className="w-full h-screen absolute top-0 left-0 z-10 duration-[4s]">
         <div
           onClick={() => cartok(false)}
-          className="w-full h-screen bg-[#0000006c]"
+          className="w-full h-dvh bg-[#0000006c]"
         ></div>
 
         <div
-          className={`w-full lg:w-100 h-screen bg-white absolute top-0 p-5 ${
+          className={`w-full lg:w-100 h-dvh bg-white absolute top-0 p-5 ${
             isopen ? "right-0" : "right-[-100px]"
           } duration-[4s] `}
         >
